@@ -1,7 +1,7 @@
 /target/*
 !/target/debug
-/target/debug/*
-!/target/debug/bash-lang
 !/target/release
+/target/debug/*
 /target/release/*
+!/target/debug/bash-lang
 !/target/release/bash-lang

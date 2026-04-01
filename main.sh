@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -uo pipefail
+./gitignore.sh
 shopt -s checkwinsize
 line() {
 	if (( $# > 0 ))

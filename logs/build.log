@@ -1,14 +1,1 @@
-   Compiling proc-macro2 v1.0.106
-   Compiling unicode-ident v1.0.24
-   Compiling quote v1.0.45
-   Compiling memchr v2.8.0
-   Compiling regex-syntax v0.8.10
-   Compiling fnv v1.0.7
-   Compiling aho-corasick v1.1.4
-   Compiling syn v2.0.117
-   Compiling regex-automata v0.4.14
-   Compiling logos-codegen v0.16.1
-   Compiling logos-derive v0.16.1
-   Compiling logos v0.16.1
-   Compiling bash-lang v0.1.0 (/home/devin/Projects/rust/bash-lang)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 6.44s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.03s
