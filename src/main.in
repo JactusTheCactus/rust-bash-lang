@@ -1,4 +1,5 @@
 fn greet(name) {
-	print("Hello, " ++ name ++ "!")
+	let msg = "Hello, " ++ name ++ "!";
+	print(msg)
 }
 greet("Devin")
