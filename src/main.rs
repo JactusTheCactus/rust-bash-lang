@@ -22,6 +22,8 @@ pub enum Token {
 	LBrace,
 	#[token("}")]
 	RBrace,
+	#[token(";")]
+	Semi,
 	#[token("[")]
 	LBracket,
 	#[token("]")]
@@ -42,6 +44,8 @@ pub enum Token {
 	And,
 	#[token("||")]
 	Or,
+	#[token("..")]
+	Ellipsis,
 	#[token("<=")]
 	LtEq,
 	#[token(">=")]
@@ -62,6 +66,8 @@ pub enum Token {
 	Else,
 	#[token("while")]
 	While,
+	#[token("loop")]
+	Loop,
 	#[token("return")]
 	Return,
 	#[regex("(?i)[a-z_][a-z_0-9]*", |lex|lex.slice().to_owned())]

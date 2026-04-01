@@ -1,5 +1,7 @@
-fn greet(name) {
+fn greet(name, count) {
 	let msg = "Hello, " ++ name ++ "!";
-	print(msg)
-}
-greet("Devin")
+	for 1..count {
+		print(msg);
+	}
+};
+greet("Devin");

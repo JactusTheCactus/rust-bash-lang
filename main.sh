@@ -11,7 +11,7 @@ line() {
 		then width=$COLUMNS
 		else width=50
 	fi
-	for ((i = (${#args} + 1); i < width; i++))
+	for ((i = (${#args} + 2); i < width; i++))
 		do printf '='
 	done
 	printf '\n'
@@ -22,7 +22,7 @@ cmd=(
 	build
 )
 dirs=(logs)
-rm -rf "${dirs[@]}"
+rm -rf "${dirs[@]}" bash-lang
 mkdir -p "${dirs[@]}"
 for i in "${cmd[@]}"; do
 	read -r -a args <<< "$i"
